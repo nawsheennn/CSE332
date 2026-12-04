@@ -6,4 +6,6 @@ It required a knowledge of the underlying instruction set architecture (ISA), an
 
 The Verilog files have been written using all three styles of modelling as necessary: Behavioral, Dataflow, and Structural.
 
-This was done for the course CSE332: Computer Organization and Architecture.
+The simulation was executed on ModelSim.
+
+This project was done for the course CSE332: Computer Organization and Architecture.
